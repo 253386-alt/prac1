@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página con Rotación</title>
+    <style>
+        /* Estilos CSS para la página */
+        body {
+            background-color: #000; /* Fondo negro */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; /* Altura de la vista completa */
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #fff; /* Color de texto blanco para que sea visible */
+        }
+
+        .nombre-rotacion {
+            font-size: 4rem; /* Tamaño de fuente grande */
+            font-weight: bold;
+            text-transform: uppercase;
+            animation: rotar 4s linear infinite; /* Animación de rotación */
+        }
+
+        /* Definición de la animación de rotación */
+        @keyframes rotar {
+            from {
+                transform: rotate(0deg); /* Estado inicial de la rotación */
+            }
+            to {
+                transform: rotate(360deg); /* Estado final de la rotación (360 grados) */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="nombre-rotacion">
+        sebastian flores castellanos
+       
+        253386
+    </div>
+
+</body>
+</html>
